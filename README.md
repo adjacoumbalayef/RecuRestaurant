@@ -2,6 +2,9 @@
 
 Tool zur Erleichterung der Verwaltung von Bestellungen, Zahlungen und der Erstellung von Belegen für ein Restaurant.
 
+# Blick
+<img width="443" height="607" alt="recu" src="https://github.com/user-attachments/assets/6411851b-682c-4e1b-be15-8bf1c03ad77c" />
+
 ## Was macht das Projekt
 - Erfassung von Bestellungen oder Verkäufen
 - Berechnung des zu zahlenden Betrags
